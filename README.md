@@ -1,8 +1,14 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarperZ9/emet/main/docs/art/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/HarperZ9/emet/main/docs/art/hero-light.svg" alt="emet: Byte-level integrity witness: MATCH, DRIFT, or UNVERIFIABLE verdicts. A chain of small linked squares, each holding a few ruled lines, winds inward to a bright core." width="100%">
-</picture>
+<p align="center">
+  <a href="https://harperz9.github.io/">
+    <img src="docs/media/banner-emet.svg" alt="emet: Zero-dependency SHA-256 byte-level integrity witness: MATCH or DRIFT." width="100%">
+  </a>
+</p>
 
+<p align="center">
+  Part of the <a href="https://harperz9.github.io/">HarperZ9 five-flagship ecosystem</a> |
+  Flagship: <a href="https://github.com/HarperZ9/flywheel">The Flywheel</a> |
+  <a href="docs/media/ecosystem-plate.svg">Ecosystem architecture plate</a>
+</p>
 
 # emet
 
