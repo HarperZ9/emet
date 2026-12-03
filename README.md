@@ -256,4 +256,4 @@ the next release.
 
 ---
 
-Built by **[Zain Dana Harper](https://harperz9.github.io)** in Seattle. More tools at [Project Telos](https://harperz9.github.io).
+Built by **[Zain Dana Harper](https://harperz9.github.io)** in Seattle. More tools at [Sovereign Epistemics Stack](https://harperz9.github.io).
